@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — projects, resume, and contact." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.png" />
+  <!-- Optional: Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">Your Name</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="/">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <h1>Hi — I'm Your Name</h1>
+          <p class="lead">Frontend developer / designer building accessible, performant web apps. I like JavaScript, good UX, and small ships that scale.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="projects.html">See projects</a>
+            <a class="btn" href="about.html">About</a>
+          </div>
+        </div>
+        <aside class="hero-image">
+          <img src="assets/hero-screenshot.png" alt="Screenshot of a project" />
+        </aside>
+      </div>
+    </section>
+
+    <section class="featured container" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured projects</h2>
+      <div class="grid projects-grid">
+        <article class="card">
+          <img class="card-img" src="assets/project-1.png" alt="Project 1 screenshot">
+          <div class="card-body">
+            <h3 class="card-title">Project One</h3>
+            <p class="card-excerpt">Short blurb about the project — problem, what you built, and impact.</p>
+            <p class="tech">Tech: HTML · CSS · JavaScript</p>
+            <div class="card-actions">
+              <a class="btn" href="projects.html#project-one">Case study</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="assets/project-2.png" alt="Project 2 screenshot">
+          <div class="card-body">
+            <h3 class="card-title">Project Two</h3>
+            <p class="card-excerpt">Another short blurb about this project and your role.</p>
+            <p class="tech">Tech: React · Node</p>
+            <div class="card-actions">
+              <a class="btn" href="projects.html#project-two">Case study</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mini-contact container">
+      <h2>Let's talk</h2>
+      <p>I'm available for freelance work and new roles. <a href="contact.html">Get in touch →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — <a href="about.html">Resume</a> · <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
